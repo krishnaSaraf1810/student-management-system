@@ -113,9 +113,28 @@ while True:
         if not found:
             print("Student not found")
 
+    # Delete Student
+    if choice == 5:
+        found = False
+
+        try:
+            delete_id = int(input("Enter student ID to delete: "))
+        except ValueError:
+            print("Invalid ID")
+            continue
+
+        for student in students:
+            if student.id == delete_id:
+                students.remove(student)
+                found = True
+                print("Student deleted successfully!")
+                break
+
+        if not found:
+            print("Student not found")
+
+
     # Exit Program
-    if choice==6:
-        print("Thank you for using Student Management System!")
+        if choice == 6:
+            print("Thank you for using Student Management System!")
         break
-    else:
-        print("Feature coming soon...")
