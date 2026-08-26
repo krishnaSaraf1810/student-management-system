@@ -135,6 +135,6 @@ while True:
 
 
     # Exit Program
-        if choice == 6:
-            print("Thank you for using Student Management System!")
+    if choice == 6:
+        print("Thank you for using Student Management System!")       
         break
